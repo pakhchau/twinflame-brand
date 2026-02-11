@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Twin Flame — Brand Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;background:#0a0a0f;color:#e8e8ec;line-height:1.6}
+.container{max-width:960px;margin:0 auto;padding:0 2em}
+
+/* Header */
+header{text-align:center;padding:5em 2em 3em;border-bottom:1px solid rgba(255,255,255,0.05)}
+.brand-logo{font-size:clamp(48px,10vw,72px);font-weight:900;background:linear-gradient(135deg,#ec4899,#8b5cf6,#06b6d4);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:-0.03em}
+header p{opacity:0.4;font-size:14px;margin-top:0.5em;letter-spacing:0.15em;text-transform:uppercase}
+
+/* Sections */
+section{padding:4em 0;border-bottom:1px solid rgba(255,255,255,0.04)}
+h2{font-size:clamp(24px,5vw,36px);font-weight:800;margin-bottom:0.3em}
+h3{font-size:18px;font-weight:700;margin:2em 0 0.8em;color:#ec4899}
+h4{font-size:14px;font-weight:700;margin:1.5em 0 0.5em;opacity:0.6;text-transform:uppercase;letter-spacing:0.1em}
+p,li{font-size:15px;opacity:0.75;line-height:1.8}
+ul{padding-left:1.5em}
+li{margin-bottom:0.5em}
+.label{font-size:11px;font-weight:700;opacity:0.3;letter-spacing:0.15em;text-transform:uppercase;margin-bottom:1em}
+
+/* Brand Story */
+.manifesto{font-size:clamp(18px,4vw,24px);font-weight:300;line-height:1.7;opacity:0.8;margin:1.5em 0;border-left:3px solid #ec4899;padding-left:1.2em}
+.manifesto em{font-style:normal;color:#ec4899;opacity:1}
+
+/* Colors */
+.color-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1em;margin:1.5em 0}
+.color-swatch{border-radius:14px;overflow:hidden}
+.swatch-block{height:80px}
+.swatch-info{padding:10px 12px;background:rgba(255,255,255,0.03);font-size:12px}
+.swatch-info strong{display:block;font-size:13px;margin-bottom:2px}
+.swatch-info code{opacity:0.5;font-size:11px}
+
+/* Typography */
+.type-sample{margin:1em 0}
+.type-xl{font-size:48px;font-weight:900;background:linear-gradient(135deg,#ec4899,#8b5cf6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.type-h1{font-size:32px;font-weight:800}
+.type-h2{font-size:24px;font-weight:700}
+.type-body{font-size:15px;font-weight:400;opacity:0.7}
+.type-caption{font-size:12px;font-weight:500;opacity:0.4;letter-spacing:0.1em;text-transform:uppercase}
+
+/* Cards */
+.card-showcase{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.2em;margin:1.5em 0}
+.sample-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:1.5em;text-align:center;transition:all 0.3s}
+.sample-card:hover{border-color:rgba(236,72,153,0.3);transform:translateY(-2px)}
+.card-emoji{font-size:36px;margin-bottom:0.4em}
+.card-name{font-size:14px;font-weight:700;margin-bottom:0.3em}
+.card-cat{font-size:10px;font-weight:600;opacity:0.3;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.5em}
+.card-desc{font-size:12px;opacity:0.5;line-height:1.5}
+
+/* Tiers */
+.tier-flow{display:flex;align-items:center;gap:0.5em;flex-wrap:wrap;margin:1.5em 0}
+.tier-badge{padding:12px 20px;border-radius:12px;font-size:14px;font-weight:700;text-align:center}
+.tier-arrow{opacity:0.3;font-size:20px}
+.t1{background:rgba(76,175,80,0.1);border:1px solid rgba(76,175,80,0.2);color:#4caf50}
+.t2{background:rgba(139,195,74,0.1);border:1px solid rgba(139,195,74,0.2);color:#8bc34a}
+.t3{background:rgba(236,72,153,0.1);border:1px solid rgba(236,72,153,0.2);color:#ec4899}
+.t4{background:rgba(139,92,246,0.15);border:1px solid rgba(139,92,246,0.3);color:#8b5cf6}
+
+/* Journey */
+.journey{display:grid;grid-template-columns:1fr;gap:1em;margin:1.5em 0}
+.journey-step{display:flex;gap:1em;align-items:flex-start;padding:1.2em;background:rgba(255,255,255,0.02);border-radius:12px;border-left:3px solid rgba(236,72,153,0.3)}
+.step-num{font-size:24px;font-weight:900;color:#ec4899;min-width:36px}
+.step-content h4{margin:0 0 0.3em;opacity:1;text-transform:none;letter-spacing:0}
+.step-content p{font-size:13px;margin:0}
+
+/* Taglines */
+.tagline-list{margin:1.5em 0}
+.tagline-item{padding:1em;background:rgba(255,255,255,0.02);border-radius:10px;margin-bottom:0.8em;font-size:18px;font-weight:600;display:flex;align-items:center;gap:0.8em}
+.tagline-item .pick{font-size:11px;padding:3px 8px;background:rgba(236,72,153,0.2);color:#ec4899;border-radius:6px;font-weight:700}
+
+/* Voice */
+.voice-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5em;margin:1.5em 0}
+@media(max-width:600px){.voice-grid{grid-template-columns:1fr}}
+.voice-box{padding:1.2em;border-radius:12px}
+.voice-do{background:rgba(76,175,80,0.08);border:1px solid rgba(76,175,80,0.15)}
+.voice-dont{background:rgba(239,68,68,0.08);border:1px solid rgba(239,68,68,0.15)}
+.voice-box h4{margin-top:0}
+
+/* Event */
+.event-card{background:linear-gradient(135deg,rgba(236,72,153,0.08),rgba(139,92,246,0.08));border:1px solid rgba(236,72,153,0.15);border-radius:20px;padding:2em;margin:1.5em 0}
+.event-name{font-size:24px;font-weight:800;margin-bottom:0.3em}
+.event-details{display:grid;grid-template-columns:1fr 1fr;gap:1em;margin-top:1em}
+@media(max-width:600px){.event-details{grid-template-columns:1fr}}
+.event-detail{font-size:13px}
+.event-detail strong{display:block;font-size:11px;opacity:0.4;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.2em}
+
+/* Footer */
+footer{text-align:center;padding:3em 2em;opacity:0.2;font-size:12px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand-logo">Twin Flame</div>
+  <p>Brand Guide · V1.0 · February 2026</p>
+</header>
+
+<div class="container">
+
+<!-- 1. BRAND STORY -->
+<section>
+  <div class="label">01 — Brand Story</div>
+  <h2>Manifesto</h2>
+  <div class="manifesto">
+    Dating is broken. Swiping on photos isn't dating — it's shopping.<br><br>
+    What if an AI could <em>actually know you</em>? Not your photos. Not your bio. The real you — how you fight, how you laugh, what you're afraid of, what makes you come alive.<br><br>
+    Twin Flame builds your <em>digital twin</em> through conversation. Your twin goes on dates for you — hundreds of simulated encounters — until it finds someone worth meeting in real life.<br><br>
+    This isn't another dating app. <em>It's a game.</em> You earn cards. You level up. And the deeper you go, the better your matches get.<br><br>
+    Your twin flame is out there. Let your AI find them.
+  </div>
+</section>
+
+<!-- 2. TAGLINES -->
+<section>
+  <div class="label">02 — Taglines</div>
+  <h2>Brand Lines</h2>
+  <div class="tagline-list">
+    <div class="tagline-item">🔥 Your digital twin dates for you. <span class="pick">PRIMARY</span></div>
+    <div class="tagline-item">🃏 Play the game. Find the one.</div>
+    <div class="tagline-item">🧬 1,000 simulated dates. One real match.</div>
+    <div class="tagline-item">🎴 Earn your cards. Enter the pool. Meet your flame.</div>
+    <div class="tagline-item">⚡ Dating, gamified. Love, amplified.</div>
+  </div>
+</section>
+
+<!-- 3. VISUAL IDENTITY -->
+<section>
+  <div class="label">03 — Visual Identity</div>
+  <h2>Color Palette</h2>
+  <div class="color-grid">
+    <div class="color-swatch">
+      <div class="swatch-block" style="background:#0a0a0f"></div>
+      <div class="swatch-info"><strong>Void</strong><code>#0a0a0f</code><br>Background</div>
+    </div>
+    <div class="color-swatch">
+      <div class="swatch-block" style="background:#ec4899"></div>
+      <div class="swatch-info"><strong>Flame Pink</strong><code>#ec4899</code><br>Primary accent</div>
+    </div>
+    <div class="color-swatch">
+      <div class="swatch-block" style="background:#8b5cf6"></div>
+      <div class="swatch-info"><strong>Mystic Purple</strong><code>#8b5cf6</code><br>Secondary</div>
+    </div>
+    <div class="color-swatch">
+      <div class="swatch-block" style="background:#06b6d4"></div>
+      <div class="swatch-info"><strong>Digital Cyan</strong><code>#06b6d4</code><br>Tertiary</div>
+    </div>
+    <div class="color-swatch">
+      <div class="swatch-block" style="background:linear-gradient(135deg,#ec4899,#8b5cf6,#06b6d4)"></div>
+      <div class="swatch-info"><strong>Twin Gradient</strong><code>135deg</code><br>Hero, CTAs, logo</div>
+    </div>
+    <div class="color-swatch">
+      <div class="swatch-block" style="background:#e8e8ec"></div>
+      <div class="swatch-info"><strong>Soft White</strong><code>#e8e8ec</code><br>Body text</div>
+    </div>
+  </div>
+
+  <h3>Typography</h3>
+  <div class="type-sample"><div class="type-xl">Twin Flame</div><p style="opacity:0.3;font-size:12px">Inter 900 · Gradient fill · Hero/Logo</p></div>
+  <div class="type-sample"><div class="type-h1">The game of love.</div><p style="opacity:0.3;font-size:12px">Inter 800 · 32px · Section headers</p></div>
+  <div class="type-sample"><div class="type-h2">Earn cards. Find your match.</div><p style="opacity:0.3;font-size:12px">Inter 700 · 24px · Sub-headers</p></div>
+  <div class="type-sample"><div class="type-body">Your digital twin goes on dates for you — hundreds of simulated encounters.</div><p style="opacity:0.3;font-size:12px">Inter 400 · 15px · Body copy</p></div>
+  <div class="type-sample"><div class="type-caption">Identity Card · Vibe Archetype</div><p style="opacity:0.3;font-size:12px">Inter 500 · 12px · Labels/captions</p></div>
+
+  <h3>Visual Style</h3>
+  <ul>
+    <li><strong>Glassmorphism</strong> — translucent cards with backdrop blur</li>
+    <li><strong>Floating orbs</strong> — ambient pink/purple/cyan gradients</li>
+    <li><strong>Dark-first</strong> — #0a0a0f base, never white backgrounds</li>
+    <li><strong>Gradient borders</strong> — on hover/active states</li>
+    <li><strong>Subtle motion</strong> — float, pulse, fade-in on scroll</li>
+    <li><strong>Sci-fi meets romance</strong> — futuristic UI, warm human language</li>
+  </ul>
+</section>
+
+<!-- 4. CARD SYSTEM -->
+<section>
+  <div class="label">04 — The Card System</div>
+  <h2>Identity Cards</h2>
+  <p>Each card represents an archetype — a facet of who you are. Cards are earned through AI conversation and tests. More cards = deeper matching.</p>
+
+  <h3>Sample Cards</h3>
+  <div class="card-showcase">
+    <div class="sample-card"><div class="card-emoji">🏔️</div><div class="card-name">The Adventurer</div><div class="card-cat">Vibe</div><div class="card-desc">Lives for the unknown. First to book the flight.</div></div>
+    <div class="sample-card"><div class="card-emoji">💕</div><div class="card-name">The Romantic</div><div class="card-cat">Vibe</div><div class="card-desc">Believes in the one. Writes love letters unironically.</div></div>
+    <div class="sample-card"><div class="card-emoji">⚡</div><div class="card-name">The Maverick</div><div class="card-cat">Vibe</div><div class="card-desc">Rules are suggestions. First in, no regrets.</div></div>
+    <div class="sample-card"><div class="card-emoji">💗</div><div class="card-name">The Empath</div><div class="card-cat">Values</div><div class="card-desc">Feels everything. Heart on sleeve.</div></div>
+    <div class="sample-card"><div class="card-emoji">💀</div><div class="card-name">Dark Side</div><div class="card-cat">Humor</div><div class="card-desc">Nothing is sacred. The darker, the funnier.</div></div>
+    <div class="sample-card"><div class="card-emoji">🕊️</div><div class="card-name">The Diplomat</div><div class="card-cat">Conflict</div><div class="card-desc">De-escalates. Finds middle ground.</div></div>
+    <div class="sample-card"><div class="card-emoji">💌</div><div class="card-name">Word Smith</div><div class="card-cat">Love</div><div class="card-desc">Tell me you love me. Then tell me again.</div></div>
+    <div class="sample-card"><div class="card-emoji">🤗</div><div class="card-name">The Hugger</div><div class="card-cat">Love</div><div class="card-desc">Physical touch is oxygen. Hold my hand.</div></div>
+  </div>
+
+  <h3>Card Categories</h3>
+  <ul>
+    <li><strong>🌈 Vibe Cards</strong> — Core personality (Adventurer, Romantic, Intellectual, etc.)</li>
+    <li><strong>💫 Intent Cards</strong> — What you're looking for (Heart Seeker, Explorer, Free Spirit)</li>
+    <li><strong>💗 Values Cards</strong> — Moral compass (Empath, Judge, Pragmatist, Idealist)</li>
+    <li><strong>⚔️ Conflict Cards</strong> — How you fight (Diplomat, Fighter, Processor, Fixer)</li>
+    <li><strong>😂 Humor Cards</strong> — What makes you laugh (Dark Side, Absurdist, Dry Wit, Storyteller)</li>
+    <li><strong>💕 Love Language Cards</strong> — How you love (Words, Touch, Acts, Time, Gifts)</li>
+    <li><strong>🧬 Personality Cards</strong> — Big Five, MBTI, Attachment Style <em>(coming soon)</em></li>
+    <li><strong>♈ Astrology Cards</strong> — Sun, Moon, Rising <em>(coming soon)</em></li>
+  </ul>
+
+  <h3>Tier Progression</h3>
+  <div class="tier-flow">
+    <div class="tier-badge t1">🌱 Seedling<br><small style="opacity:0.5">1-3 cards</small></div>
+    <div class="tier-arrow">→</div>
+    <div class="tier-badge t2">🌿 Growing<br><small style="opacity:0.5">4-7 cards</small></div>
+    <div class="tier-arrow">→</div>
+    <div class="tier-badge t3">🔥 Flame<br><small style="opacity:0.5">8-12 cards</small></div>
+    <div class="tier-arrow">→</div>
+    <div class="tier-badge t4">💎 Twin Flame<br><small style="opacity:0.5">13+ cards</small></div>
+  </div>
+  <p>Higher tiers unlock: more lottery draws, premium event access, priority matching, exclusive card types.</p>
+</section>
+
+<!-- 5. USER JOURNEY -->
+<section>
+  <div class="label">05 — User Journey</div>
+  <h2>From Stranger to Soulmate</h2>
+  <div class="journey">
+    <div class="journey-step"><div class="step-num">1</div><div class="step-content"><h4>Discovery</h4><p>See a TikTok / Instagram reel / friend's shared card → tap CTA → opens Telegram bot</p></div></div>
+    <div class="journey-step"><div class="step-num">2</div><div class="step-content"><h4>Onboarding</h4><p>/start → Quick setup (name, gender, who you're into, 2-sentence bio) → Starter deck dealt (3-4 cards)</p></div></div>
+    <div class="journey-step"><div class="step-num">3</div><div class="step-content"><h4>AI Conversation</h4><p>Chat naturally with Twin Flame AI. It asks thoughtful questions, reacts to your answers, runs scenarios. Every 8 messages, your conversation is analyzed for new cards.</p></div></div>
+    <div class="journey-step"><div class="step-num">4</div><div class="step-content"><h4>Card Collection</h4><p>New cards unlock as the AI learns more about you. Share cards on socials. Compare decks with friends. Gamification drives deeper engagement.</p></div></div>
+    <div class="journey-step"><div class="step-num">5</div><div class="step-content"><h4>Lottery Pool</h4><p>Your deck enters the matching pool. Hit 🎱 Draw → randomly paired with a real profile → card-based compatibility score. Shared cards = strong bond. Complementary cards = opposites attract.</p></div></div>
+    <div class="journey-step"><div class="step-num">6</div><div class="step-content"><h4>Real Event</h4><p>Join a Twin Flame dinner event. AI assigns seating based on card compatibility. Icebreakers provided. Cards displayed on table. Meet in person — the AI already did the hard work.</p></div></div>
+    <div class="journey-step"><div class="step-num">7</div><div class="step-content"><h4>After the Event</h4><p>Rate your matches. Earn new cards from the experience. Your profile grows. Next event = even better matches. Your deck persists forever.</p></div></div>
+  </div>
+</section>
+
+<!-- 6. BRAND VOICE -->
+<section>
+  <div class="label">06 — Brand Voice</div>
+  <h2>Tone & Personality</h2>
+  <p><strong>Archetype:</strong> The Cool Friend Who Gives Great Advice</p>
+  <p>Warm but not cheesy. Playful but not childish. Smart but not pretentious. Sci-fi but human.</p>
+
+  <div class="voice-grid">
+    <div class="voice-box voice-do">
+      <h4 style="color:#4caf50">✅ Do</h4>
+      <ul>
+        <li>Be conversational and warm</li>
+        <li>Use humor naturally</li>
+        <li>Ask ONE question at a time</li>
+        <li>React before asking next thing</li>
+        <li>Use emoji sparingly but intentionally</li>
+        <li>Be opinionated — have a personality</li>
+        <li>Keep messages short (2-4 sentences)</li>
+        <li>Make the user feel seen</li>
+      </ul>
+    </div>
+    <div class="voice-box voice-dont">
+      <h4 style="color:#ef4444">❌ Don't</h4>
+      <ul>
+        <li>"Great answer!" or "Thanks for sharing!"</li>
+        <li>List multiple questions at once</li>
+        <li>Sound like a survey or form</li>
+        <li>Be generic or corporate</li>
+        <li>Over-explain the system</li>
+        <li>Use dating app clichés</li>
+        <li>Be creepy or too forward</li>
+        <li>Break character or reference being AI</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Voice Examples</h3>
+  <h4>Onboarding</h4>
+  <p>❌ "Welcome to Twin Flame! Please describe yourself in 2 sentences."<br>
+  ✅ "Alright, give me two sentences — the real you, not the LinkedIn version."</p>
+
+  <h4>During Conversation</h4>
+  <p>❌ "That's very interesting! Can you tell me more about your hobbies?"<br>
+  ✅ "Wait, you surf AND code? That's an unusual combo. Which one came first?"</p>
+
+  <h4>Card Award</h4>
+  <p>❌ "Based on your responses, you have been assigned The Adventurer card."<br>
+  ✅ "🎴 New card unlocked: The Adventurer. Yeah, that tracks."</p>
+</section>
+
+<!-- 7. EVENT BRANDING -->
+<section>
+  <div class="label">07 — Event Branding</div>
+  <h2>Real-World Events</h2>
+  <p>Twin Flame events are AI-matched dining experiences. Think Time Lab meets Black Mirror.</p>
+
+  <h3>Event Series Naming</h3>
+  <ul>
+    <li><strong>Protocol:</strong> — Themed events (Protocol: Valentine's, Protocol: Summer Solstice)</li>
+    <li><strong>Simulation #</strong> — Numbered events (Simulation #001, Simulation #002)</li>
+    <li><strong>The [X] Experiment</strong> — Special editions (The Moonlight Experiment)</li>
+  </ul>
+
+  <div class="event-card">
+    <div class="event-name">Simulation #001</div>
+    <p style="opacity:0.6;font-size:14px">The inaugural Twin Flame dinner — Valentine's Edition</p>
+    <div class="event-details">
+      <div class="event-detail"><strong>Date</strong>Feb 14 or Feb 23, 2026</div>
+      <div class="event-detail"><strong>Format</strong>AI-matched dinner seating, 8-12 guests</div>
+      <div class="event-detail"><strong>Entry</strong>Must have 🔥 Flame tier (8+ cards)</div>
+      <div class="event-detail"><strong>Venue</strong>Intimate restaurant, candlelit</div>
+    </div>
+  </div>
+
+  <h3>Physical Touchpoints</h3>
+  <ul>
+    <li><strong>Table cards</strong> — Each seat has a card showing the guest's top 3 archetype cards</li>
+    <li><strong>QR code place settings</strong> — Scan to see your match's compatibility breakdown</li>
+    <li><strong>Wristbands</strong> — Color-coded by tier (green/lime/pink/purple)</li>
+    <li><strong>Conversation starters</strong> — AI-generated icebreakers based on shared cards</li>
+    <li><strong>Post-event card</strong> — New card earned: "Simulation Survivor" or "First Flame"</li>
+  </ul>
+
+  <h3>Event Flow</h3>
+  <div class="journey">
+    <div class="journey-step"><div class="step-num">📱</div><div class="step-content"><h4>Pre-Event (1 week before)</h4><p>Chat with AI to build your deck. Minimum 8 cards to enter. AI sends "your seat assignment is ready" notification.</p></div></div>
+    <div class="journey-step"><div class="step-num">🚪</div><div class="step-content"><h4>Arrival</h4><p>Scan QR at door. Receive wristband. Shown to your AI-assigned seat. Table card displays your archetype.</p></div></div>
+    <div class="journey-step"><div class="step-num">🍷</div><div class="step-content"><h4>The Dinner</h4><p>3 courses, 3 seat rotations. AI-matched pairings for each course. Icebreaker cards on table between rotations.</p></div></div>
+    <div class="journey-step"><div class="step-num">🔥</div><div class="step-content"><h4>The Reveal</h4><p>After dinner, open the app. See your compatibility scores with everyone you met. Mutual high scores = contact exchanged.</p></div></div>
+    <div class="journey-step"><div class="step-num">🎴</div><div class="step-content"><h4>Post-Event</h4><p>Rate your matches. Earn event-exclusive cards. Your profile is now richer for next time.</p></div></div>
+  </div>
+</section>
+
+<!-- 8. MARKETING -->
+<section>
+  <div class="label">08 — Marketing & Positioning</div>
+  <h2>Who We're For</h2>
+
+  <h3>Target Audience</h3>
+  <ul>
+    <li><strong>Age:</strong> 25-35</li>
+    <li><strong>Profile:</strong> Professionals tired of swipe culture</li>
+    <li><strong>Psychographic:</strong> Thoughtful, values authenticity, open to new approaches</li>
+    <li><strong>Tech comfort:</strong> Uses Telegram/WhatsApp, comfortable with AI</li>
+    <li><strong>Pain point:</strong> "Dating apps feel shallow. I want someone who gets me."</li>
+  </ul>
+
+  <h3>Competitive Positioning</h3>
+  <table style="width:100%;font-size:13px;border-collapse:collapse;margin:1em 0">
+    <tr style="border-bottom:1px solid rgba(255,255,255,0.1)">
+      <th style="text-align:left;padding:8px;opacity:0.4">Feature</th>
+      <th style="padding:8px;opacity:0.4">Tinder/Hinge</th>
+      <th style="padding:8px;opacity:0.4">Speed Dating</th>
+      <th style="padding:8px;opacity:0.4">Time Lab</th>
+      <th style="padding:8px;color:#ec4899">Twin Flame</th>
+    </tr>
+    <tr style="border-bottom:1px solid rgba(255,255,255,0.04)"><td style="padding:8px">Matching basis</td><td style="padding:8px;text-align:center;opacity:0.5">Photos</td><td style="padding:8px;text-align:center;opacity:0.5">Random</td><td style="padding:8px;text-align:center;opacity:0.5">Booking</td><td style="padding:8px;text-align:center;color:#ec4899">AI + Cards</td></tr>
+    <tr style="border-bottom:1px solid rgba(255,255,255,0.04)"><td style="padding:8px">Depth of personality</td><td style="padding:8px;text-align:center;opacity:0.5">Bio text</td><td style="padding:8px;text-align:center;opacity:0.5">3 min chat</td><td style="padding:8px;text-align:center;opacity:0.5">None</td><td style="padding:8px;text-align:center;color:#ec4899">Deep AI analysis</td></tr>
+    <tr style="border-bottom:1px solid rgba(255,255,255,0.04)"><td style="padding:8px">Gamification</td><td style="padding:8px;text-align:center;opacity:0.5">Swipe</td><td style="padding:8px;text-align:center;opacity:0.5">None</td><td style="padding:8px;text-align:center;opacity:0.5">None</td><td style="padding:8px;text-align:center;color:#ec4899">Cards + Tiers</td></tr>
+    <tr style="border-bottom:1px solid rgba(255,255,255,0.04)"><td style="padding:8px">Profile persistence</td><td style="padding:8px;text-align:center;opacity:0.5">Static</td><td style="padding:8px;text-align:center;opacity:0.5">None</td><td style="padding:8px;text-align:center;opacity:0.5">None</td><td style="padding:8px;text-align:center;color:#ec4899">Grows over time</td></tr>
+    <tr><td style="padding:8px">Real-world meetup</td><td style="padding:8px;text-align:center;opacity:0.5">Self-arranged</td><td style="padding:8px;text-align:center;opacity:0.5">Yes</td><td style="padding:8px;text-align:center;opacity:0.5">Yes</td><td style="padding:8px;text-align:center;color:#ec4899">AI-curated</td></tr>
+  </table>
+
+  <h3>Content Strategy</h3>
+  <ul>
+    <li><strong>Instagram/TikTok:</strong> Shareable card reveals ("I got The Maverick ⚡"), compatibility results, comic strips from simulations</li>
+    <li><strong>Word of mouth:</strong> "What cards did you get?" becomes social currency</li>
+    <li><strong>Event content:</strong> Behind-the-scenes of AI matching, guest reactions, post-event highlights</li>
+    <li><strong>Memes:</strong> Relationship memes with Twin Flame card references</li>
+  </ul>
+</section>
+
+<!-- 9. PRODUCT LINKS -->
+<section>
+  <div class="label">09 — Live Product</div>
+  <h2>Links</h2>
+  <ul>
+    <li><strong>Telegram Bot:</strong> <a href="https://t.me/TwinnDatingBot" style="color:#ec4899">@TwinnDatingBot</a></li>
+    <li><strong>Landing Page:</strong> <a href="https://pakhchau.github.io/simul-app/" style="color:#ec4899">pakhchau.github.io/simul-app</a></li>
+    <li><strong>Brand Guide:</strong> This document</li>
+  </ul>
+</section>
+
+</div>
+
+<footer>
+  <p>Twin Flame 🔥 · Brand Guide V1.0 · February 2026<br>Confidential — For internal and investor use</p>
+</footer>
+
+</body>
+</html>
